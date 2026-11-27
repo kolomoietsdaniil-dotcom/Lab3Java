@@ -44,27 +44,27 @@ public class Main {
     public static void task1(Scanner scanner) {
         Place[] places = new Place[4];
 
-        System.out.print("Input coordinates of Place: ");
+        System.out.println("Input coordinates of Place: ");
         String place_coord = scanner.next();
         places[0] = new Place(place_coord);
 
-        System.out.print("Input coordinates center of Area: ");
+        System.out.println("Input coordinates center of Area: ");
         String area_coord = scanner.next();
-        System.out.print("Input value of Area: ");
+        System.out.println("Input value of Area: ");
         double area_value = scanner.nextDouble();
         places[1] = new Area(area_coord, area_value);
 
-        System.out.print("Input coordinates of City: ");
+        System.out.println("Input coordinates of City: ");
         String city_coord = scanner.next();
-        System.out.print("Input population of City: ");
+        System.out.println("Input population of City: ");
         int city_population = scanner.nextInt();
         places[2] = new City(city_coord, city_population);
 
-        System.out.print("Input coordinates of Metropolis: ");
+        System.out.println("Input coordinates of Metropolis: ");
         String metropolis_coord = scanner.next();
-        System.out.print("Input population of Metropolis: ");
+        System.out.println("Input population of Metropolis: ");
         int metropolis_population = scanner.nextInt();
-        System.out.print("Input area of agglomeration of Metropolis: ");
+        System.out.println("Input area of agglomeration of Metropolis: ");
         double area_of_metropolis_value = scanner.nextDouble();
         places[3] = new Metropolis(metropolis_coord, metropolis_population, area_of_metropolis_value);
 
